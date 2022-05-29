@@ -1,4 +1,3 @@
-<details>
-<summary>HomeBroker</summary>
-<summary>DealBroker</summary>
-</details>
+<details><summary>HomeBroker</summary></details>
+<details><summary>DealBroker</summary></details>
+
