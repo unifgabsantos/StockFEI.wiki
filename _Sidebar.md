@@ -2,7 +2,4 @@
 
 <details open>
 <summary>Test</summary>
-<br>
-Well, you asked for it!
-</details>
 <summary></summary>
