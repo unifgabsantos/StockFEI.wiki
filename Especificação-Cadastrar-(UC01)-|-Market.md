@@ -16,7 +16,7 @@ Uma nova conta é criada para o cliente, bem como uma conta digital para transfe
 * Nome Completo;
 * E-mail;
 * Senha e confirmação;
-* CPF;
+* CPF;> 
 * Endereço;
 * Celular.
 
