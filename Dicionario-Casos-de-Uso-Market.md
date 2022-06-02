@@ -5,3 +5,4 @@
 * Realiza Depósito (UC05) - teste
 * Realiza Saque (UC06) - teste
 * Gerar Relatório Individual (UC07) - teste
+* Gerar Relatórios (UC08) - teste
