@@ -1,0 +1,7 @@
+| | Gera Relatório |
+| Identificador |  UC006 |
+|  Atores |  Market |
+|  Sumário |  teste |
+|Fluxo Principal| |
+|Fluxo Alternativo| |
+|Fluxo de Exceção| |
