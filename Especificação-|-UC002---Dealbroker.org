@@ -8,9 +8,9 @@ Receber ordens de compra.
 1. Receber a ordem do Market
 2. Pregão estar aberto.
 ** Fluxo Principal
-1. O Market envia uma verificação para validar a abertura do pregão.
-2. O sistema verifica se são 10 horas em São Paulo (UTC-3).
-3. O sistema responde ao Market com uma mensagem dizendo que o pregão foi aberto.
+1. O Market envia uma ordem de compra para o sistema.
+2. O sistema verifica se o pregão está aberto.
+3. O sistema valida e processa a ordem.
 ** Fluxo Alternativo
 1. O sistema verifica que não são 10 horas em São Paulo (UTC-3).
 2. O sistema responde ao Market com uma mensagem dizendo que o pregão não foi aberto por conta do horario.
