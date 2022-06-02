@@ -22,4 +22,5 @@ A carteira atualizada do cliente é mostrada.
 
 ### Fluxo de Exceção
 3a. Broker sinaliza que a carteira do cliente está vazia.
+
 3a2. Sistema sinaliza que não há nada na carteira no momento.
