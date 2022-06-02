@@ -3,9 +3,10 @@
 ** Atores
 Market
 ** Sumário 
-Abrir o pregão para permitir a compra e venda das ações.
+Receber ordens de compra.
 ** Pré-Condição
-Ser 10 horas em São Paulo (UTC-3).
+1. Receber a ordem do Market
+2. Pregão estar aberto.
 ** Fluxo Principal
 1. O Market envia uma verificação para validar a abertura do pregão.
 2. O sistema verifica se são 10 horas em São Paulo (UTC-3).
