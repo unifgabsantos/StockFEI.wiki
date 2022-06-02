@@ -1,7 +1,21 @@
-| | Recebe ordem de Venda |
-| Identificador |  UC003  |
-|  Atores |  Market |
-|  Sumário |  teste |
-|Fluxo Principal| |
-|Fluxo Alternativo| |
-|Fluxo de Exceção| |
+* UC002 - Recebe ordem de Compra
+
+** Atores
+Market
+** Sumário 
+Receber ordens de venda.
+** Pré-Condição
+1. Receber a ordem do Market
+2. Pregão estar aberto.
+** Fluxo Principal
+1. O Market envia uma ordem de venda para o sistema.
+2. O sistema verifica se o pregão está aberto.
+3. O sistema valida e processa a ordem.
+4. O sistema responde para o Market dizendo que a ordem foi executada com sucesso.
+** Fluxo Alternativo
+1. O Sistema Verifica que o usuário tem conta em outro Market.
+2. O sistema responde para o Market dizendo que a ordem não foi executada, pois, o usuário tem conta em outro Market.
+** Fluxo de Exceção
+1. O sistema não responde por falta de conexão.
+** Fim do caso de Uso
+
