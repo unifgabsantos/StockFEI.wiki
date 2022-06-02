@@ -1,4 +1,4 @@
-* UC001 - Abertura do Pregão
+* UC004 - Fechamento do Pregão
 
 ** Atores
 Market
