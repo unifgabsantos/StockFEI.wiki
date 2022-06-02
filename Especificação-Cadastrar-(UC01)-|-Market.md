@@ -1,2 +1,4 @@
 ###  Atores
 Principal : Cliente
+
+### Sumario
