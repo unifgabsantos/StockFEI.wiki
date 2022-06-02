@@ -13,10 +13,10 @@ Uma nova conta é criada para o cliente, bem como uma conta digital para transfe
 ### Fluxo Principal
 1. Cliente solicita o cadastro na tela de login.
 2. Uma nova tela com um formulário abaixo é apresentada.
-* Nome Completo;
-* E-mail;
-* Senha e confirmação;
-* CPF;> 
+>* Nome Completo;
+>* E-mail;
+>* Senha e confirmação;
+* CPF;
 * Endereço;
 * Celular.
 
