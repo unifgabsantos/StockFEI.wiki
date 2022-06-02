@@ -1,4 +1,4 @@
-* UC001 - Abertura do Pregão
+* UC005 - Cadastra Empresa
 
 ** Atores
 Market
