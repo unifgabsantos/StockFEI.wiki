@@ -1,4 +1,5 @@
 # DealBroker
+### Gabriel Lopes - 22.219.003-5
 [Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Casos-de-Usos---DealBroker)<br>
 [Dicionário - Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Dicionario-Casos-de-Uso-DealBroker)
 ### Especificações Casos de Uso
