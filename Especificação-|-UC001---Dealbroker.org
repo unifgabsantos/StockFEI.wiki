@@ -2,6 +2,3 @@
 | Identificador |  UC001  |
 |  Atores |  Market |
 |  Sumário |  teste |
-|Fluxo Principal| |
-|Fluxo Alternativo| |
-|Fluxo de Exceção| |
