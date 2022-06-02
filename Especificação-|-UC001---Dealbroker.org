@@ -14,6 +14,6 @@ Ser 10 horas em São Paulo (UTC-3).
 1. O sistema verifica que não são 10 horas em São Paulo (UTC-3).
 2. O sistema responde ao Market com uma mensagem dizendo que o pregão não foi aberto por conta do horario.
 ** Fluxo de Exceção
-
+1. O sistema não responde por falta de conexão.
 ** Fim do caso de Uso
 
