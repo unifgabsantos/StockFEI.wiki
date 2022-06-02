@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/Market/Casos%20De%20Uso/CasosDeUso_Market.drawio.png)
