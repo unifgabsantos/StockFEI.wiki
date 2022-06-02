@@ -4,4 +4,3 @@
 * UC004 - Funcionabilidade para receber a ordem de venda, valida e responde se a venda foi sucedida.  <br>
 * UC005 - Funcionabilidade para encerrar a compra e venda de ações.<br>
 * UC006 - TEXTO <br>
-* UC007 - TEXTO <br>
