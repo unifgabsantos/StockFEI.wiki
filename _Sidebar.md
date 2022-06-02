@@ -22,3 +22,7 @@
 [UC06 - Realiza Saque](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Realiza-Saque-(UC06)-%7C-Market)<br>
 [UC07 - Gerar Relatório Individual](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Gerar-Relat%C3%B3rio-Individual-(UC07)-%7C-Market)<br>
 [UC08 - Gerar Relatório Consolidado](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Gerar-Relat%C3%B3rio-Consolidado-(UC08)-%7C-Market)<br>
+
+### Diagrama de Classes
+[Diagrama de Classes - Market](https://github.com/unifgabsantos/StockFEI/wiki/Diagrama-de-Classes---Market)<br>
+
