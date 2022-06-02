@@ -30,4 +30,4 @@ Uma nova conta é criada para o cliente, bem como uma conta digital para transfe
 ### Fluxo de Exceção
 4a. Sistema verifica que já se trata de um usuário cadastrado ou temos alguma diferença entre as senhas apresentadas.
 
-4a2. Sistema sinaliza os campos que apresentam erro.
+4a2. Sistema destaca os campos que apresentam erro.
