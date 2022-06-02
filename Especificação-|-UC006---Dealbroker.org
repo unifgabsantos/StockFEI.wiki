@@ -1,21 +1,16 @@
 * UC006 - Gera Relatório
 
 ** Atores
-Empresa
+Auditoria
 ** Sumário 
-Cadastrar as ações de uma empresa.
+Solicitação de relatório.
 ** Pré-Condição
-Dados corretos da Empresa.
+
 ** Fluxo Principal
-1. A empresa envia os dados necessários para o IPO (Oferta pública inicial).
-2. O sistema verifica e valida todas as informações.
-3. O sistema salva todos os dados da empresa.
-4. O sistema adiciona na lista de ações que poderão ter ordens de compra e venda.
-5. O sistema responde dizendo que a empresa foi cadastrada com sucesso.
+
 ** Fluxo Alternativo
-1. A empresa não fornece dados validos.
-2. O sistema responde dizendo que a empresa não foi cadastrada.
+
 ** Fluxo de Exceção
-1. O sistema não responde por falta de conexão.
+
 ** Fim do caso de Uso
 
