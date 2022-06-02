@@ -30,6 +30,9 @@ Solicitação de criação de ordem é enviada ao Broker.
 3a2. Cliente retorna para a etapa 2.
 
 
+***
+
+
 5a. Sistema retorna que a negociação não é valida devido saldo insuficiente para execução da ordem.
 
 5a2. Cliente retorna para a etapa 3.
