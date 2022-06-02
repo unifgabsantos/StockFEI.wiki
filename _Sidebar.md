@@ -14,10 +14,10 @@
 [Dicionário - Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Dicionario-Casos-de-Uso-Market)
 ### Especificações Casos de Uso
 [UC01 - Cadastrar](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC02 - Visualizar Carteira](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC03 - Criar Ordem](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC04 - Cancelar Ordem](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC05 - Realiza Depósito](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC06 - Realiza Saque](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC07 - Gerar Relatório Individual](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC08 - Gerar Relatório Consolidado](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
+[UC02 - Visualizar Carteira](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Visualizar-Carteira-(UC02)-%7C-Market)<br>
+[UC03 - Criar Ordem](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Criar-Ordem-(UC03)-%7C-Market)<br>
+[UC04 - Cancelar Ordem](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cancelar-Ordem-(UC04)-%7C-Market)<br>
+[UC05 - Realiza Depósito](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Realiza-Dep%C3%B3sito-(UC05)-%7C-Market)<br>
+[UC06 - Realiza Saque](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Realiza-Saque-(UC06)-%7C-Market)<br>
+[UC07 - Gerar Relatório Individual](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Gerar-Relat%C3%B3rio-Individual-(UC07)-%7C-Market)<br>
+[UC08 - Gerar Relatório Consolidado](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Gerar-Relat%C3%B3rio-Consolidado-(UC08)-%7C-Market)<br>
