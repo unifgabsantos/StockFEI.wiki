@@ -2,3 +2,14 @@
 | Identificador |  UC001  |
 |  Atores |  Market |
 |  Sumário |  teste |
+
+** Pré-Condição
+
+** Fluxo Principal
+
+** Fluxo Alternativo
+
+** Fluxo de Exceção
+
+** Fim do caso de Uso
+
