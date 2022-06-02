@@ -1,1 +1,7 @@
-![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/DealBroker/Casos%20De%20Uso/Diagrama.png)
+UC001 - 
+UC002 -
+UC003 -
+UC004 -
+UC005 -
+UC006 -
+UC007 -
