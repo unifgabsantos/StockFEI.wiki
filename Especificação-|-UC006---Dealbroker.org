@@ -5,12 +5,17 @@ Auditoria
 ** Sumário 
 Solicitação de relatório.
 ** Pré-Condição
-
+1. Dados válidos do auditor 
+2. Dados referente ao relatório solicitado.
 ** Fluxo Principal
-
+1. A Auditoria solicita um relatório com as devidas especificações.
+2. O Sistema verifica os dados da Auditoria.
+3. O Sistema gera os relatórios.
+4. O Sistema responde com o relatório solicitado.
 ** Fluxo Alternativo
-
+1. Os dados da Auditoria estavam incorretos.
+2. O sistema responde com uma mensagem dizendo que não foi possivel gerar o relatório.
 ** Fluxo de Exceção
-
+1. O sistema não responde por falta de conexão.
 ** Fim do caso de Uso
 
