@@ -5,7 +5,7 @@ Market
 ** Sumário 
 Abrir o pregão para permitir a compra e venda das ações.
 ** Pré-Condição
-Ser 10 horas em São Paulo (UTC-3)
+Ser 10 horas em São Paulo (UTC-3).
 ** Fluxo Principal
 
 ** Fluxo Alternativo
