@@ -3,7 +3,7 @@
 ** Atores
 Market
 ** Sumário 
-O sistema abre o pregão e fica disponível para receber ordens de compra e venda.
+Abrir o pregão para permitir a compra e venda das ações.
 ** Pré-Condição
 
 ** Fluxo Principal
