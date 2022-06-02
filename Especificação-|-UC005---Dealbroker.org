@@ -1,7 +1,19 @@
-| | Cadastra Empresa |
-| Identificador |  UC005  |
-|  Atores |  Market |
-|  Sumário |  teste |
-|Fluxo Principal| |
-|Fluxo Alternativo| |
-|Fluxo de Exceção| |
+* UC001 - Abertura do Pregão
+
+** Atores
+Market
+** Sumário 
+Abrir o pregão para permitir a compra e venda das ações.
+** Pré-Condição
+Ser 10 horas em São Paulo (UTC-3).
+** Fluxo Principal
+1. O Market envia uma verificação para validar a abertura do pregão.
+2. O sistema verifica se são 10 horas em São Paulo (UTC-3).
+3. O sistema responde ao Market com uma mensagem dizendo que o pregão foi aberto.
+** Fluxo Alternativo
+1. O sistema verifica que não são 10 horas em São Paulo (UTC-3).
+2. O sistema responde ao Market com uma mensagem dizendo que o pregão não foi aberto por conta do horario.
+** Fluxo de Exceção
+1. O sistema não responde por falta de conexão.
+** Fim do caso de Uso
+
