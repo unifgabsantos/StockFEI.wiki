@@ -9,6 +9,7 @@
 [UC005 - Cadastra Empresa](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005---Dealbroker)<br>
 [UC006 - Gera Relatório](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006---Dealbroker)<br>
 # Market
+## Gabriel Leite - 22.219.028-2
 [Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Casos-de-Uso-Market)<br>
 [Dicionário - Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Dicionario-Casos-de-Uso-Market)
 ### Especificações Casos de Uso
