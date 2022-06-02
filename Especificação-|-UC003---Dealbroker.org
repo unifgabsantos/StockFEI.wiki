@@ -1,4 +1,4 @@
-* UC002 - Recebe ordem de Compra
+* UC003 - Recebe ordem de Venda
 
 ** Atores
 Market
