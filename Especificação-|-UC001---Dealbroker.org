@@ -1,9 +1,9 @@
 * UC001 - Abertura do Pregão
 
 ** Atores
-
+Market
 ** Sumário 
-
+O sistema abre o pregão e fica disponível para receber ordens de compra e venda.
 ** Pré-Condição
 
 ** Fluxo Principal
