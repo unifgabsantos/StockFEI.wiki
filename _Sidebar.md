@@ -19,4 +19,4 @@
 [UC05 - Realiza Depósito](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
 [UC06 - Realiza Saque](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
 [UC07 - Gerar Relatório Individual](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
-[UC08 - Gerar Relatórios](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
+[UC08 - Gerar Relatório Consolidado](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Cadastrar-(UC01)-%7C-Market)<br>
