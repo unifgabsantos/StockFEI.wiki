@@ -1,1 +1,1 @@
-![]()
+![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/DealBroker/Casos%20De%20Uso/Diagrama.png)
