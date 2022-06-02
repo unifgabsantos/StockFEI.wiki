@@ -25,6 +25,7 @@ A ordem é cancelada.
 
 ### Fluxo de Exceção
 5a. Broker retorna que a ordem não pôde ser cancelada e o motivo.
+
 5a2. Sistema notifica o cliente e retorna para etapa 1.
 
 
