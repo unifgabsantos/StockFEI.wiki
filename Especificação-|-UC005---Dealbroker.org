@@ -1,7 +1,7 @@
 * UC005 - Cadastra Empresa
 
 ** Atores
-Market
+Empresa
 ** Sumário 
 Abrir o pregão para permitir a compra e venda das ações.
 ** Pré-Condição
