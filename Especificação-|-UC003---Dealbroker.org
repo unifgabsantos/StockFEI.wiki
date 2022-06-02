@@ -1,0 +1,7 @@
+| | Recebe ordem de Venda |
+| Identificador |  UC003  |
+|  Atores |  Market |
+|  Sumário |  teste |
+|Fluxo Principal| |
+|Fluxo Alternativo| |
+|Fluxo de Exceção| |
