@@ -17,7 +17,7 @@ Receber ordens de compra.
 ** Fluxo de Exceção
 1. O sistema não responde por falta de conexão.
 2. O sistema não consegue validar alguma informação.
-1. 1. teste
+2.b teste
 
 ** Fim do caso de Uso
 
