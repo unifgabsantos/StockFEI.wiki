@@ -1,7 +1,6 @@
 ###  Atores
-Principal : Cliente
-
-Secundário : Broker
+Principal : Cliente<br>
+Secundário : Broker<br>
 
 ### Sumario
 Cadastro de um novo cliente na plataforma.
