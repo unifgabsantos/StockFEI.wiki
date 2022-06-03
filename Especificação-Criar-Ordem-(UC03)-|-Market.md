@@ -1,6 +1,6 @@
 ###  Atores
-Principal : Cliente
-Secundário : Broker
+Principal : Cliente<br>
+Secundário : Broker<br>
 
 ### Sumario
 Negociação de ações feito por meio do Market e executada pelo Broker.
@@ -16,13 +16,13 @@ Solicitação de criação de ordem é enviada ao Broker.
 
 
 ### Fluxo Principal
-1. Cliente entra na tela de negociações.
-2. Cliente busca por um empresa através de seu código (ID).
-3. Sistema abre a tela de negociação para aquela empresa.
-4. Cliente solicita uma OC ou OV.
-5. A ordem é enviada para o Broker.
-6. Broker retorna que é uma negociação válida.
-7. Broker retorna que a ordem foi executada.
+1. Cliente entra na tela de negociações.<br>
+2. Cliente busca por um empresa através de seu código (ID).<br>
+3. Sistema abre a tela de negociação para aquela empresa.<br>
+4. Cliente solicita uma OC ou OV.<br>
+5. A ordem é enviada para o Broker.<br>
+6. Broker retorna que é uma negociação válida.<br>
+7. Broker retorna que a ordem foi executada.<br>
 
 ### Fluxo de Exceção
 3a. Sistema não encontra o ID da empresa.<br>
