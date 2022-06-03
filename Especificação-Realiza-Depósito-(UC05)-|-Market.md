@@ -13,9 +13,9 @@ O sistema recebe o valor monetário para utilização dentro da plataforma.
 ***
 
 ### Fluxo Principal
-1. O cliente entra na tela de depósitos.
-2. Cliente realiza a transferência para a conta indicada.
-3. Quando o valor é recebido, a carteira é atualizada.
+1. O cliente entra na tela de depósitos.<br>
+2. Cliente realiza a transferência para a conta indicada.<br>
+3. Quando o valor é recebido, a carteira é atualizada.<br>
 
 
 
