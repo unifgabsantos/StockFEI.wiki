@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/DealBroker/DiagramasDeSequencia/UC001/Diagrama.png)
