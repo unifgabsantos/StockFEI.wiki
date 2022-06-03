@@ -12,6 +12,8 @@
 ### Diagrama de Classes
 [Diagrama de Classes - DealBroker](https://github.com/unifgabsantos/StockFEI/wiki/Diagrama-de-Classes-DealBroker)<br>
 ### Diagramas de Sequência
+### Diagramas de Estados
+### Diagrama de Atividades
 # Market
 ### Gabriel Leite - 22.219.028-2
 [Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Casos-de-Uso-Market)<br>
