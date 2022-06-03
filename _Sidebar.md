@@ -37,3 +37,17 @@
 ### Diagrama de Classes
 [Diagrama de Classes - Market](https://github.com/unifgabsantos/StockFEI/wiki/Diagrama-de-Classes---Market)<br>
 
+### Diagramas de Sequência
+[Sequência | UC01 - Cadastrar]()<br>
+[Sequência | UC02 - Visualizar Carteira]()<br>
+[Sequência | UC03 - Criar Ordem]()<br>
+[Sequência | UC04 - Cancelar Ordem]()<br>
+[Sequência | UC05 - Realiza Depósito]()<br>
+[Sequência | UC06 - Realiza Saque]()<br>
+[Sequência | UC07 - Gerar Relatório Individual]()<br>
+[Sequência | UC08 - Gerar Relatório Consolidado]()<br>
+
+### Diagramas de Estados
+
+### Diagrama de Atividades
+
