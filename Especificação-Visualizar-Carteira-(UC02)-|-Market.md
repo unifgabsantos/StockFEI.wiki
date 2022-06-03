@@ -17,11 +17,10 @@ A carteira atualizada do cliente é mostrada.
 
 
 ### Fluxo Principal
-1. Cliente entra na tela de visualização da carteira.
-2. Broker envia todas as informações referentes a carteira atual do cliente.
-3. Sistema mostra a carteira atualizada do cliente.
+1. Cliente entra na tela de visualização da carteira.<br>
+2. Broker envia todas as informações referentes a carteira atual do cliente.<br>
+3. Sistema mostra a carteira atualizada do cliente.<br>
 
 ### Fluxo de Exceção
-3a. Broker sinaliza que a carteira do cliente está vazia.
-
-3a2. Sistema sinaliza que não há nada na carteira no momento.
+3a. Broker sinaliza que a carteira do cliente está vazia.<br>
+3a2. Sistema sinaliza que não há nada na carteira no momento.<br>
