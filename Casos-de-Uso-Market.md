@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/Market/Casos%20De%20Uso/CasosDeUso_Market.png)
+![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/Market/Casos%20De%20Uso/CasosDeUso_Market_rev1.png)
