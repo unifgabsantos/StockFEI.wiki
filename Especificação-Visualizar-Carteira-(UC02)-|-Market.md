@@ -1,5 +1,6 @@
 ###  Atores
 Principal : Cliente
+
 Secundário : Broker
 
 ### Sumario
