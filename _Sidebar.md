@@ -12,7 +12,7 @@
 ### Diagrama de Classes
 [Diagrama de Classes - DealBroker](https://github.com/unifgabsantos/StockFEI/wiki/Diagrama-de-Classes-DealBroker)<br>
 ### Diagramas de Sequência
-[Sequência | UC001 - Abertura do Pregão]()<br>
+[Sequência | UC001 - Abertura do Pregão](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia---Abertura-do-Preg%C3%A3o)<br>
 [Sequência | UC002 - Recebe Ordem de Compra]()<br>
 [Sequência | UC003 - Recebe Ordem de Venda]()<br>
 [Sequência | UC004 - Fechamento do Pregão]()<br>
