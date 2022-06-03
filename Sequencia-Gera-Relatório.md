@@ -1,1 +1,1 @@
-test
+![](https://github.com/unifgabsantos/StockFEI/blob/main/DealBroker/DiagramasDeSequencia/UC006/Diagrama.png?raw=true)
