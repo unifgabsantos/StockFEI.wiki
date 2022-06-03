@@ -11,6 +11,7 @@
 [UC006 - Gera Relatório](https://github.com/unifgabsantos/StockFEI/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006---Dealbroker)<br>
 ### Diagrama de Classes
 [Diagrama de Classes - DealBroker](https://github.com/unifgabsantos/StockFEI/wiki/Diagrama-de-Classes-DealBroker)<br>
+### Diagramas de Sequência
 # Market
 ### Gabriel Leite - 22.219.028-2
 [Casos de Uso](https://github.com/unifgabsantos/StockFEI/wiki/Casos-de-Uso-Market)<br>
