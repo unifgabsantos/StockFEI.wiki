@@ -28,6 +28,5 @@ Uma nova conta é criada para o cliente, bem como uma conta digital para transfe
 5. Sistema sinaliza o fim do cadastro e envia um e-mail de confirmação.
 
 ### Fluxo de Exceção
-4a. Sistema verifica que já se trata de um usuário cadastrado ou temos alguma diferença entre as senhas apresentadas.
-
-4a2. Sistema destaca os campos que apresentam erro.
+4a. Sistema verifica que já se trata de um usuário cadastrado ou temos alguma diferença entre as senhas apresentadas.<br>
+4a2. Sistema destaca os campos que apresentam erro.<br>
