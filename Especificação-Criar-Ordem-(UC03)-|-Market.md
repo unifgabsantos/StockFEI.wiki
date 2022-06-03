@@ -25,20 +25,16 @@ Solicitação de criação de ordem é enviada ao Broker.
 7. Broker retorna que a ordem foi executada.
 
 ### Fluxo de Exceção
-3a. Sistema não encontra o ID da empresa.
-
-3a2. Cliente retorna para a etapa 2.
-
+3a. Sistema não encontra o ID da empresa.<br>
+3a2. Cliente retorna para a etapa 2.<br>
 
 ***
 
 
-5a. Sistema retorna que a negociação não é valida devido saldo insuficiente para execução da ordem.
+5a. Sistema retorna que a negociação não é valida devido saldo insuficiente para execução da ordem.<br>
+5a2. Cliente retorna para a etapa 3.<br>
 
-5a2. Cliente retorna para a etapa 3.
-
-5b. Sistema retorna que a negociação não é válida pelo motivo de o cliente não possuir as ações especificadas para venda.
-
-5b2. Cliente retorna para a etapa 3.
+5b. Sistema retorna que a negociação não é válida pelo motivo de o cliente não possuir as ações especificadas para venda.<br>
+5b2. Cliente retorna para a etapa 3.<br>
 
 
