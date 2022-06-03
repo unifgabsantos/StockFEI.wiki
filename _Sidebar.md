@@ -16,7 +16,7 @@
 [Sequência | UC002 - Recebe Ordem de Compra](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia-Recebe-Ordem-de-Compra)<br>
 [Sequência | UC003 - Recebe Ordem de Venda](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia-Recebe-Ordem-de-Venda)<br>
 [Sequência | UC004 - Fechamento do Pregão](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia-Fechamento-do-Preg%C3%A3o)<br>
-[Sequência | UC005 - Cadastra Empresa]()<br>
+[Sequência | UC005 - Cadastra Empresa](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia-Cadastra-Empresa)<br>
 [Sequência | UC006 - Gera Relatório](https://github.com/unifgabsantos/StockFEI/wiki/Sequencia-Gera-Relat%C3%B3rio)<br>
 ### Diagramas de Estados
 ### Diagrama de Atividades
