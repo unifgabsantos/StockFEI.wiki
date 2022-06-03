@@ -21,9 +21,9 @@ O valor é retirado da carteira e transferido para a conta desejada.
 6. O valor transferido é descontado da carteira do cliente.
 
 ### Fluxo de Exceção
-4a. O valor solicitado para saque não está disponível.
+4a. O valor solicitado para saque não está disponível.<br>
+4a2. Cliente volta para etapa 2.<br>
 
-4a2. Cliente volta para etapa 2.
 
 
 
