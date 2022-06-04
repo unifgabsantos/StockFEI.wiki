@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/unifgabsantos/StockFEI/main/Market/Diagrama_Classes_Market.png)
+![](https://github.com/unifgabsantos/StockFEI/blob/main/Market/DiagramaDeSequencia/Sequencia_RealizarSaque.png)
